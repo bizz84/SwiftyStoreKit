@@ -44,7 +44,7 @@ These are intermediate / advanced tasks that will hopefully be implemented in th
 
 ### Local Receipt validation
 
-SwiftyStoreKit offers a reference implementation for [receipt validation with Apple](https://github.com/bizz84/SwiftyStoreKit/blob/master/SwiftyStoreKit/AppleReceiptValidator.swift).
+SwiftyStoreKit offers a reference implementation for [receipt validation with Apple](https://github.com/bizz84/SwiftyStoreKit/blob/master/Sources/SwiftyStoreKit/AppleReceiptValidator.swift).
 
 This could be extended by implementing local receipt validation as recommended by Apple. See [related issue](https://github.com/bizz84/SwiftyStoreKit/issues/101).
 
@@ -57,7 +57,7 @@ See [related issue](https://github.com/bizz84/SwiftyStoreKit/issues/128).
 The payment flows are unit tested fairly extensively. Additional unit test coverage is welcome:
 
 - [ ] Dependency injection for SwiftyStoreKit dependencies
-- [ ] Unit tests on main [SwiftyStoreKit class](https://github.com/bizz84/SwiftyStoreKit/blob/master/SwiftyStoreKit/SwiftyStoreKit.swift).
+- [ ] Unit tests on main [SwiftyStoreKit class](https://github.com/bizz84/SwiftyStoreKit/blob/master/Sources/SwiftyStoreKit/SwiftyStoreKit.swift).
 - [ ] Unit tests for receipt verification code.
 
 See [related issue](https://github.com/bizz84/SwiftyStoreKit/issues/38).
